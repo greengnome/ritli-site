@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { Analytics } from '@vercel/analytics/react';
 import {
   OG_IMAGE,
   SITE_DESCRIPTION,
@@ -50,7 +51,13 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Vercel Web Analytics counts page visits without cookies. Vercel
+            serves its script once Web Analytics is on for the project. Each
+            page here is a full load, so the plain React component is enough. */}
+        <Analytics />
+      </body>
     </html>
   );
 }
