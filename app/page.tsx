@@ -137,10 +137,10 @@ export default function Home() {
                 </span>
               </div>
               <div>
-                <b>No ads or analytics</b>
+                <b>No ads or tracking</b>
                 <span>
-                  No advertising, no third-party analytics, no cross-app
-                  tracking.
+                  The app has no advertising, no analytics and no cross-app
+                  tracking. This site counts visits without cookies.
                 </span>
               </div>
               <div>

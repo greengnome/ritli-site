@@ -10,7 +10,7 @@ export const SITE_URL = (
 
 export const SITE_NAME = 'Ritli';
 
-export const SITE_TITLE = 'Ritli: a calm focus timer for iPhone';
+export const SITE_TITLE = 'Ritli: a calm Pomodoro focus timer for iPhone';
 
 export const SITE_DESCRIPTION =
   'Pick one thing and give it 25 minutes. Ritli is a focus timer for iPhone with tasks, real breaks, a Lock Screen timer and clear weekly stats. Download it on the App Store.';
