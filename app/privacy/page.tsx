@@ -5,12 +5,13 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   alternates: { canonical: '/privacy' },
   description:
-    'How Ritli handles local task and timer data, notifications, and support messages. Learn about your privacy choices and deleting data.',
+    'How Ritli handles local app data, notifications, website analytics, and support messages. Learn about your privacy choices and deleting data.',
 };
 
 const sections = [
   ['local-data', 'Information stored by the app'],
   ['notifications', 'Notifications & Lock Screen'],
+  ['website-analytics', 'Website analytics'],
   ['support', 'Support messages'],
   ['deletion', 'Retention, deletion & backups'],
   ['choices', 'Your privacy choices'],
@@ -34,13 +35,13 @@ export default function PrivacyPolicy() {
         <header className="privacy-intro">
           <p className="privacy-meta">
             Ritli: Focus Timer · Last updated{' '}
-            <time dateTime="2026-11-14">November 14, 2026</time>
+            <time dateTime="2026-12-21">December 21, 2026</time>
           </p>
           <h1>Privacy Policy</h1>
           <p>
             Ritli: Focus Timer is provided by Kirill Gladkov (“we,” “us”). This
             policy explains how we handle information when you use the Ritli iOS
-            app or contact us for support.
+            app, visit ritli.app, or contact us for support.
           </p>
           <p>
             For privacy questions or requests, contact{' '}
@@ -116,6 +117,41 @@ export default function PrivacyPolicy() {
                 looking at your screen. Turn that setting off to hide task names
                 from Ritli’s Live Activities. iOS also provides controls for
                 Live Activities and notification visibility.
+              </p>
+            </section>
+
+            <section
+              id="website-analytics"
+              aria-labelledby="website-analytics-title"
+            >
+              <h2 id="website-analytics-title">Website analytics</h2>
+              <p>
+                Ritli.app uses Vercel Web Analytics to understand which pages
+                people visit. This service does not use cookies for analytics.
+              </p>
+              <p>
+                Vercel may process the time of a visit, page URLs and filtered
+                query parameters, referring sites, approximate location,
+                browser and operating system details, device type, and the
+                analytics script version.
+              </p>
+              <p>
+                To count visits, Vercel derives a temporary identifier from the
+                incoming request. Vercel discards the visitor session after 24
+                hours. We use aggregate traffic statistics, not individual
+                browsing profiles.
+              </p>
+              <p>
+                This analytics service is for the website only. Tasks, timer
+                routines, and focus session history from the Ritli iOS app are
+                not sent to Vercel Web Analytics.
+              </p>
+              <p>
+                For details, see{' '}
+                <a href="https://vercel.com/docs/analytics/privacy-policy">
+                  Vercel’s Web Analytics privacy documentation
+                </a>
+                .
               </p>
             </section>
 
